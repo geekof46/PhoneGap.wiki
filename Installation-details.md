@@ -32,3 +32,17 @@ Go through Details of how to install any package using choco cmd
 
 follow the following documentation for further installation
 http://juristr.com/blog/2014/08/node-grunt-yeoman-bower/
+
+
+4) grunt Installation:
+
+   cmd1:
+
+npm install -g grunt
+
+cmd 2:
+
+npm install -g grunt-cli
+
+
+5)
